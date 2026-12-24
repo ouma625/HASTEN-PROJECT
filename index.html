@@ -1,0 +1,211 @@
+html = r'''<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Hasten makes parcel delivery simple with convenient door-to-door collection and delivery in Kikuyu, Karen and surrounding areas." />
+  <meta name="theme-color" content="#071c35" />
+  <title>Hasten | Your Parcels. Our Priority. Delivered.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="#home" aria-label="Hasten home">
+        <span class="brand-mark">H<span>•</span></span>
+        <span class="brand-name">HASTEN</span>
+      </a>
+
+      <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false" aria-controls="primary-nav">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="primary-nav" id="primary-nav">
+        <a href="#home">Home</a>
+        <a href="#services">Services</a>
+        <a href="#how-it-works">How It Works</a>
+        <a href="#about">About Us</a>
+        <a href="#coverage">Coverage</a>
+        <a href="#contact">Contact</a>
+        <a class="btn btn-small btn-orange nav-cta" href="#book">Book a Delivery</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-shade"></div>
+      <div class="container hero-content">
+        <p class="eyebrow eyebrow-light"><span></span> COURIER &amp; DELIVERY SERVICES</p>
+        <h1>Your parcels.<br><em>Our priority.</em><br>Delivered.</h1>
+        <p class="hero-copy">From your doorstep to their destination, Hasten makes sending and receiving parcels easier, more convenient and dependable.</p>
+        <div class="hero-actions">
+          <a class="btn btn-orange" href="#book">Book a Delivery <span aria-hidden="true">→</span></a>
+          <a class="btn btn-outline-light" href="#services">Explore Our Services</a>
+        </div>
+        <div class="hero-note">
+          <span class="note-icon">✓</span>
+          <span>Local delivery, made simple</span>
+        </div>
+      </div>
+      <div class="hero-bottom container">
+        <span>Currently serving</span>
+        <strong>Kikuyu</strong><i></i><strong>Karen</strong><span class="hero-bottom-muted">and surrounding neighbourhoods</span>
+      </div>
+    </section>
+
+    <section class="quick-process">
+      <div class="container process-strip">
+        <div class="process-intro">
+          <span class="eyebrow">THE HASTEN WAY</span>
+          <h2>Delivery without<br>the hassle.</h2>
+        </div>
+        <div class="mini-step"><span class="mini-icon">01</span><div><strong>Book</strong><small>Tell us what needs to move.</small></div></div>
+        <div class="mini-step"><span class="mini-icon">02</span><div><strong>We collect</strong><small>We come to your location.</small></div></div>
+        <div class="mini-step"><span class="mini-icon">03</span><div><strong>We deliver</strong><small>Your parcel reaches its destination.</small></div></div>
+      </div>
+    </section>
+
+    <section class="section" id="services">
+      <div class="container">
+        <div class="section-heading">
+          <div><p class="eyebrow">WHAT WE DO</p><h2>Delivery solutions<br><span>that move with you.</span></h2></div>
+          <p>Whether it is a personal parcel or a customer order, Hasten is working to make local delivery straightforward and convenient.</p>
+        </div>
+        <div class="service-grid">
+          <article class="service-card">
+            <div class="service-photo photo-door"><span class="photo-label">01 / PERSONAL</span></div>
+            <div class="service-body"><span class="service-icon">⌂</span><h3>Door-to-Door Delivery</h3><p>Convenient collection from the sender and delivery directly to the recipient's preferred address.</p><a href="#book" class="text-link">Arrange a delivery <span>→</span></a></div>
+          </article>
+          <article class="service-card">
+            <div class="service-photo photo-sameday"><span class="photo-label">02 / EXPRESS</span></div>
+            <div class="service-body"><span class="service-icon">↗</span><h3>Same-Day Delivery</h3><p>Delivery options for time-sensitive parcels, subject to distance, rider availability and confirmation.</p><a href="#book" class="text-link">Request a delivery <span>→</span></a></div>
+          </article>
+          <article class="service-card">
+            <div class="service-photo photo-business"><span class="photo-label">03 / BUSINESS</span></div>
+            <div class="service-body"><span class="service-icon">▣</span><h3>Business Deliveries</h3><p>Flexible delivery support for small businesses, shops and online vendors fulfilling customer orders.</p><a href="#contact" class="text-link">Discuss business deliveries <span>→</span></a></div>
+          </article>
+          <article class="service-card">
+            <div class="service-photo photo-collection"><span class="photo-label">04 / COLLECTION</span></div>
+            <div class="service-body"><span class="service-icon">□</span><h3>Item Collection</h3><p>Request collection and transportation of suitable items from a designated pickup point.</p><a href="#book" class="text-link">Arrange a collection <span>→</span></a></div>
+          </article>
+        </div>
+        <p class="section-footnote">Service availability, parcel eligibility and delivery timelines are confirmed when a request is reviewed.</p>
+      </div>
+    </section>
+
+    <section class="how-section section" id="how-it-works">
+      <div class="container how-layout">
+        <div class="how-copy">
+          <p class="eyebrow eyebrow-light">SIMPLE FROM START TO FINISH</p>
+          <h2>Four steps.<br><span>One easier delivery.</span></h2>
+          <p>We are designing the Hasten experience to keep the process clear, convenient and easy to follow.</p>
+          <a class="btn btn-orange" href="#book">Start a Booking <span>→</span></a>
+        </div>
+        <div class="steps-list">
+          <div class="step"><span>01</span><div><h3>Place your booking</h3><p>Share your pickup point, destination and parcel details.</p></div></div>
+          <div class="step"><span>02</span><div><h3>We arrange collection</h3><p>We review the request and coordinate a rider where service is available.</p></div></div>
+          <div class="step"><span>03</span><div><h3>Your parcel is on its way</h3><p>The parcel is transported carefully to the delivery destination.</p></div></div>
+          <div class="step"><span>04</span><div><h3>Delivery is confirmed</h3><p>We confirm once the parcel has been handed over to the recipient.</p></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section why-section" id="about">
+      <div class="container why-layout">
+        <div class="why-visual">
+          <div class="why-image"></div>
+          <div class="why-stamp"><strong>H</strong><span>DELIVERING<br>CONVENIENCE</span></div>
+        </div>
+        <div class="why-copy">
+          <p class="eyebrow">WHY HASTEN</p>
+          <h2>More than a delivery.<br><span>A better experience.</span></h2>
+          <p class="lead">We believe getting a parcel from one place to another should not be complicated. Hasten is being built around practical service, clear communication and customer convenience.</p>
+          <div class="benefit-list">
+            <div><span>✓</span><p><strong>Convenient collection</strong><small>We aim to collect from the location you specify.</small></p></div>
+            <div><span>✓</span><p><strong>Simple online requests</strong><small>A straightforward way to submit delivery details.</small></p></div>
+            <div><span>✓</span><p><strong>Careful parcel handling</strong><small>We treat every accepted parcel responsibly.</small></p></div>
+            <div><span>✓</span><p><strong>Customer-focused support</strong><small>Clear communication throughout the process.</small></p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="coverage-section section" id="coverage">
+      <div class="container coverage-layout">
+        <div>
+          <p class="eyebrow eyebrow-light">WHERE WE DELIVER</p>
+          <h2>Starting close.<br><span>Growing with you.</span></h2>
+          <p>Hasten's initial operational focus is on Kikuyu and Karen and their surrounding neighbourhoods. We plan to strengthen our local network before expanding into additional areas.</p>
+          <div class="location-pills"><span>⌖ Kikuyu &amp; surroundings</span><span>⌖ Karen &amp; surroundings</span></div>
+          <a class="btn btn-orange" href="#book">Check Delivery Availability <span>→</span></a>
+        </div>
+        <div class="coverage-art" aria-label="Illustration of local delivery coverage">
+          <div class="map-grid"></div><div class="route route-one"></div><div class="route route-two"></div>
+          <div class="map-pin pin-kikuyu"><span>⌖</span><b>KIKUYU</b></div>
+          <div class="map-pin pin-karen"><span>⌖</span><b>KAREN</b></div>
+          <div class="map-center">H</div>
+          <small class="map-caption">LOCAL DELIVERY NETWORK</small>
+        </div>
+      </div>
+    </section>
+
+    <section class="section booking-section" id="book">
+      <div class="container booking-layout">
+        <div class="booking-intro">
+          <p class="eyebrow">LET'S GET IT MOVING</p>
+          <h2>Ready to send<br><span>a parcel?</span></h2>
+          <p>Send us your delivery details and our team can follow up to confirm availability, pricing and the next steps.</p>
+          <div class="booking-assurance"><span>✓</span><p><strong>No online payment is taken here.</strong><small>This form prepares a request; your delivery is not confirmed until Hasten contacts you.</small></p></div>
+        </div>
+        <form class="booking-form" id="booking-form">
+          <div class="form-heading"><div><span class="form-kicker">DELIVERY REQUEST</span><h3>Tell us about your delivery</h3></div><span class="form-number">01 — 05</span></div>
+          <div class="form-row">
+            <label>Sender's name<input type="text" name="sender" placeholder="Your full name" required></label>
+            <label>Sender's phone<input type="tel" name="senderPhone" placeholder="e.g. 07XX XXX XXX" required></label>
+          </div>
+          <label>Pickup location<input type="text" name="pickup" placeholder="Estate, building or clear landmark" required></label>
+          <div class="form-row">
+            <label>Recipient's name<input type="text" name="recipient" placeholder="Recipient's full name" required></label>
+            <label>Recipient's phone<input type="tel" name="recipientPhone" placeholder="e.g. 07XX XXX XXX" required></label>
+          </div>
+          <label>Delivery location<input type="text" name="destination" placeholder="Estate, building or clear landmark" required></label>
+          <div class="form-row">
+            <label>Parcel description<input type="text" name="parcel" placeholder="Briefly describe the item" required></label>
+            <label>Preferred delivery date<input type="date" name="date" id="delivery-date" required></label>
+          </div>
+          <label class="consent"><input type="checkbox" required><span>I confirm that the information provided is accurate and the parcel is suitable for courier delivery.</span></label>
+          <button class="btn btn-orange form-submit" type="submit">Prepare Delivery Request <span>→</span></button>
+          <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+          <p class="form-disclaimer">Demo booking form: it opens your email application with the request details. Connect a booking backend or business email before accepting live online bookings.</p>
+        </form>
+      </div>
+    </section>
+
+    <section class="final-cta">
+      <div class="container final-cta-inner">
+        <div><p class="eyebrow eyebrow-light">HASTEN — DELIVERING CONVENIENCE</p><h2>Make your next delivery<br><span>the easy part.</span></h2></div>
+        <a href="#book" class="btn btn-orange">Book a Delivery <span>→</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="contact">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a class="brand brand-light" href="#home"><span class="brand-mark">H<span>•</span></span><span class="brand-name">HASTEN</span></a>
+        <p>Delivering convenience.<br>Connecting people.</p>
+      </div>
+      <div><h4>Explore</h4><a href="#home">Home</a><a href="#about">About Us</a><a href="#services">Our Services</a><a href="#how-it-works">How It Works</a></div>
+      <div><h4>Our Services</h4><a href="#services">Door-to-Door Delivery</a><a href="#services">Same-Day Delivery</a><a href="#services">Business Deliveries</a><a href="#services">Item Collection</a></div>
+      <div><h4>Get in touch</h4><p>Kikuyu &amp; Karen, Kenya</p><a href="#book">Request a delivery</a><p class="contact-placeholder">Add your official phone number<br>and business email before launch.</p></div>
+    </div>
+    <div class="container footer-bottom"><span>© <span id="year"></span> Hasten. All rights reserved.</span><span>Delivering Convenience. Connecting People.</span></div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
