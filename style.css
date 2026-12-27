@@ -161,7 +161,57 @@ button, input { font: inherit; }
 
 .why-layout { display: grid; grid-template-columns: 1fr 1fr; gap: 90px; align-items: center; }
 .why-visual { position: relative; min-height: 475px; }
-.why-image { position: absolute; inset: 0 42px 35px 0; background: url("https://images.unsplash.com/photo-1601584115197-04ecc0da31d7?auto=format&fit=crop&w=1000&q=85") center/cover; }
+.why-visual {
+    position: relative;
+    min-height: 475px;
+}
+
+.why-image {
+    position: absolute;
+    inset: 0 42px 35px 0;
+    overflow: hidden;
+}
+
+.why-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+/* HASTEN LOGO AND TAGLINE */
+
+.why-stamp {
+    width: 145px;
+    min-height: 145px;
+    position: absolute;
+    right: 0;
+    bottom: 0;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+
+    background: var(--orange);
+    padding: 12px;
+    text-align: center;
+}
+
+.why-stamp img {
+    width: 75px;
+    height: 75px;
+    object-fit: contain;
+}
+
+.why-stamp span {
+    color: var(--navy);
+    font-size: 9px;
+    font-weight: 800;
+    letter-spacing: 1.2px;
+    line-height: 1.5;
+}
 .why-stamp { width: 145px; height: 145px; position: absolute; right: 0; bottom: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 5px; background: var(--orange); color: var(--navy); text-align: center; }
 .why-stamp strong { font-size: 48px; line-height: 1; }
 .why-stamp span { font-size: 8px; font-weight: 800; letter-spacing: 1.3px; line-height: 1.5; }
