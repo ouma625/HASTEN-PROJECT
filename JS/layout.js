@@ -1,3 +1,4 @@
+
 async function loadComponent(elementId, filePath) {
     const element = document.getElementById(elementId);
 
@@ -17,7 +18,6 @@ async function loadComponent(elementId, filePath) {
     }
 }
 
-
 async function initializeLayout() {
 
     // Load navbar
@@ -26,12 +26,11 @@ async function initializeLayout() {
     // Load footer
     await loadComponent("footer", "components/footer.html");
 
-    // MOBILE NAVIGATION
+    // Mobile navigation
     const menuToggle = document.querySelector(".menu-toggle");
     const primaryNav = document.querySelector(".primary-nav");
 
     if (menuToggle && primaryNav) {
-
         menuToggle.addEventListener("click", () => {
 
             const isOpen = primaryNav.classList.toggle("active");
@@ -41,34 +40,23 @@ async function initializeLayout() {
                 "aria-label",
                 isOpen ? "Close navigation" : "Open navigation"
             );
-
         });
 
-        // Close menu after clicking a link
         primaryNav.querySelectorAll("a").forEach(link => {
-
             link.addEventListener("click", () => {
-
                 primaryNav.classList.remove("active");
-
                 menuToggle.setAttribute("aria-expanded", "false");
                 menuToggle.setAttribute("aria-label", "Open navigation");
-
             });
-
         });
-
     }
 
-    // AUTOMATIC COPYRIGHT YEAR
+    // Automatic copyright year
     const year = document.getElementById("year");
 
     if (year) {
         year.textContent = new Date().getFullYear();
     }
-
 }
 
-
-// Start layout
 document.addEventListener("DOMContentLoaded", initializeLayout);
