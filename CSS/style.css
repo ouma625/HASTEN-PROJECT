@@ -91,7 +91,7 @@ button, input { font: inherit; }
             rgba(4, 19, 37, .15) 75%,
             rgba(4, 19, 37, .08) 100%
         ),
-        url("IMAGES/HERO SECTION IMAGE.png");
+        url("../IMAGES/HERO SECTION IMAGE.png");
 
     background-position: center, center 43%;
     background-size: cover;
